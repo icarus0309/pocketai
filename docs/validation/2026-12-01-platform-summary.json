@@ -34,11 +34,12 @@
     ],
     "public_evidence": [
       "2026-12-01-p50-0.8b.json",
-      "2026-12-01-p50-2b.json"
+      "2026-12-01-p50-2b.json",
+      "2026-12-01-p50-agent.json"
     ],
     "automatic_media_semantic_flags": "Keyword match only; red/Chinese-red is insufficient to establish image quality",
-    "pi_filesystem_round_trip": "pending updated APK installation confirmation and device retest",
-    "prior_pi_attempt": "Failed parsing malformed nested tool-call JSON; no successful write/read round trip recorded; earlier list_files continuation does not establish this workflow",
+    "pi_filesystem_round_trip": "passed three times on P50 Pro CPU: two runs on earlier APK and one Chinese offline run on final installed APK; each had write_file, read_file and a final model response",
+    "prior_pi_attempt": "Earlier malformed nested tool-call JSON attempt failed; later three synthetic write/read workflows passed; an out-of-workspace request also repeated list_files",
     "llm_npu_execution_verified": false,
     "current_pi_apk": {
       "filename": "pocketai-android-0.2.0.apk",
@@ -46,8 +47,27 @@
       "sha256": "adf50a0dfa18ee1c6a99430bc00e75b58e05ed9fdb4896de5c4d194ae0740bcb",
       "signature": "development, v2/v3 verified",
       "shared_ui_sha256": "36ead03c22945a2832351b4533337b13419285b90bec68d710fc12406308692e",
-      "final_apk_device_validation": "pending device owner installation confirmation"
-    }
+      "final_apk_device_validation": "Installed; pulled APK SHA256 matched; one real Chinese offline write_file/read_file/final-response sample passed"
+    },
+    "tested_installed_pi_apk": {
+      "version": "0.2.0",
+      "sha256": "adf50a0dfa18ee1c6a99430bc00e75b58e05ed9fdb4896de5c4d194ae0740bcb",
+      "pulled_base_apk_sha256_matches": true,
+      "write_read_round_trip_passed": true,
+      "chinese_offline_round_trip_passed": true,
+      "model_calls_per_round_trip": 3,
+      "tool_errors": 0,
+      "evidence": "2026-12-01-p50-agent.json"
+    },
+    "pi_limitations": [
+      "Only three workspace sandbox tools, not general phone automation",
+      "Three successful synthetic workflows do not establish broad task reliability or stability",
+      "Out-of-workspace request previously repeated list_files",
+      "Earlier malformed tool-call JSON failure retained; success scope is recorded separately for each APK SHA256"
+    ],
+    "earlier_tested_pi_apk_sha256": "bd3ed096472a0982fc4129431f53626d5f3daece133c85cf74118fe804b5cdbd",
+    "successful_pi_write_read_samples": 3,
+    "chinese_offline_pi_samples": 2
   },
   "windows": {
     "hardware": {
