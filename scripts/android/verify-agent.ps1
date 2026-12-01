@@ -26,7 +26,10 @@ function Quote-Remote([string]$Text) {
 }
 $wifi = ((Device @('shell','settings','get','global','wifi_on')) -join '').Trim()
 $data = ((Device @('shell','settings','get','global','mobile_data')) -join '').Trim()
+$stayAwake = ((Device @('shell','settings','get','global','stay_on_while_plugged_in')) -join '').Trim()
+if ($stayAwake -notmatch '^\d+$' -and $stayAwake -ne 'null') { throw 'Cannot preserve the original screen-awake setting' }
 try {
+    Device @('shell','svc','power','stayon','usb') | Out-Null
     if ($DisableNetwork) {
         Device @('shell','svc','wifi','disable') | Out-Null
         Device @('shell','svc','data','disable') | Out-Null
@@ -71,4 +74,10 @@ try {
         Device @('shell','svc','data',$(if($data -eq '1'){'enable'}else{'disable'})) | Out-Null
         Write-Output 'Restored original network state.'
     }
+    if ($stayAwake -eq 'null') {
+        Device @('shell','settings','delete','global','stay_on_while_plugged_in') | Out-Null
+    } else {
+        Device @('shell','settings','put','global','stay_on_while_plugged_in',$stayAwake) | Out-Null
+    }
+    Write-Output 'Restored original screen-awake setting.'
 }
