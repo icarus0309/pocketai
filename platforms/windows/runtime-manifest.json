@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "node": {
+    "version": "24.18.1",
+    "url": "https://nodejs.org/dist/v24.18.1/node-v24.18.1-win-x64.zip",
+    "sha256": "ec56b84a7551893ab2324ebdfdc4ab974a63b4781162600b68a1293cc3e53765",
+    "archive": "node-v24.18.1-win-x64.zip",
+    "directory": "node-v24.18.1-win-x64",
+    "executable": "node.exe",
+    "source": "https://nodejs.org/dist/v24.18.1/SHASUMS256.txt"
+  },
+  "llamaCpu": {
+    "version": "b12774",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-win-cpu-x64.zip",
+    "sha256": "44b70b20f3374eec3d16a002beceefef33cc3565678caeb3eea5f6cacba61836",
+    "archive": "llama-b12774-bin-win-cpu-x64.zip",
+    "directory": "llama-b12774-cpu-x64",
+    "executable": "llama-server.exe",
+    "source": "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b12774"
+  },
+  "llamaVulkan": {
+    "version": "b12774",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-win-vulkan-x64.zip",
+    "sha256": "d29a16265d26ef7598209caaf1a544cbfa6abe2858c24b0ce4ae6bff87a76f22",
+    "archive": "llama-b12774-bin-win-vulkan-x64.zip",
+    "directory": "llama-b12774-vulkan-x64",
+    "executable": "llama-server.exe",
+    "source": "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b12774"
+  },
+  "vcRedist": {
+    "version": "14.52.37029.0",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/78d061c5-9ef3-42ab-98ed-3309d1095dc4/9C02C9ED120F671B900E6B9471D890E3B2414117A7E53F4AE2E855466FA2B7C9/VC_redist.x64.exe",
+    "sha256": "9c02c9ed120f671b900e6b9471d890e3b2414117a7e53f4ae2e855466fa2b7c9",
+    "directory": "vc-redist-14.52.37029.0",
+    "executable": "VC_redist.x64.exe",
+    "source": "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist",
+    "publisher": "Microsoft Corporation"
+  },
+  "model": {
+    "id": "qwen3.5-2b-q4_k_m",
+    "name": "Qwen3.5-2B Q4_K_M",
+    "publisher": "bartowski (community quantization of Qwen/Qwen3.5-2B)",
+    "revision": "7d26695454df6de5fbcce2e58681e62dae06ce43",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-2B-GGUF/resolve/7d26695454df6de5fbcce2e58681e62dae06ce43/Qwen_Qwen3.5-2B-Q4_K_M.gguf",
+    "modelscopeRevision": "d3399bedb662ace70a19545d7ef2d9a838e3e2eb",
+    "modelscopeUrl": "https://modelscope.cn/models/bartowski/Qwen_Qwen3.5-2B-GGUF/resolve/d3399bedb662ace70a19545d7ef2d9a838e3e2eb/Qwen_Qwen3.5-2B-Q4_K_M.gguf",
+    "modelscopeSource": "https://modelscope.cn/api/v1/models/bartowski/Qwen_Qwen3.5-2B-GGUF/repo/files?Revision=d3399bedb662ace70a19545d7ef2d9a838e3e2eb&Recursive=true",
+    "filename": "Qwen_Qwen3.5-2B-Q4_K_M.gguf",
+    "bytes": 1396198496,
+    "sha256": "57a1085840f497d764a7fc5d346922dbde961efb54cc792ea81d694fd846a1d8",
+    "source": "https://huggingface.co/bartowski/Qwen_Qwen3.5-2B-GGUF/tree/7d26695454df6de5fbcce2e58681e62dae06ce43"
+  }
+}

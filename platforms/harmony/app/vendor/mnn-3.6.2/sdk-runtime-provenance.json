@@ -1,0 +1,11 @@
+{
+  "source": "OpenHarmony 6.0.0.2 Release public SDK, native component 6.0.0.49 / API 20",
+  "official_source_url": "https://repo.huaweicloud.com/openharmony/os/6.0.0.2-Release/ohos-sdk-windows_linux-public.tar.gz",
+  "runtime_in_sdk": "native/llvm/lib/aarch64-linux-ohos/libc++_shared.so",
+  "runtime_sha256": "b0455e6756bc102afa17b6bbfc934d941bbfb7db4d7d5e74ef453fb770274230",
+  "notice": "SDK-NOTICE.txt",
+  "notes": [
+    "The runtime is bundled unchanged from the already prepared official SDK.",
+    "No ABI macro was overridden. Compile for aarch64-linux-ohos to select the SDK libcxx-ohos headers."
+  ]
+}

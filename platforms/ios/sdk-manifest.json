@@ -1,0 +1,36 @@
+{
+  "version": "3.6.2",
+  "publisher": "alibaba/MNN",
+  "release": "https://github.com/alibaba/MNN/releases/tag/3.6.2",
+  "sourceCommit": "7e3c6fb5225d3ccf22807ee641332669df34650d",
+  "asset": "mnn_3.6.2_ios_armv82_cpu_metal.zip",
+  "url": "https://github.com/alibaba/MNN/releases/download/3.6.2/mnn_3.6.2_ios_armv82_cpu_metal.zip",
+  "bytes": 3639079,
+  "sha256": "e095b387a85339d3926ba090e2d48fa2303a43f11e1cb3115f91b77174c9b9dd",
+  "frameworkPath": "MNN-iOS-CPU-GPU/Static/MNN.framework",
+  "binaryBytes": 11882016,
+  "binarySha256": "4942d54ea7d28f966cb2507fc75b09c387c079aa9bf8bb19eaff14b12343fe24",
+  "binaryFormat": "Apple ARM64 Mach-O object archive; device iOS, not a simulator or OHOS library",
+  "cxxNamespace": "std::__1",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/LICENSE.txt",
+  "licenseSha256": "a830d59c4f98d110e0540d0581efada06192ba6e798434307d1794b07a290302",
+  "staticVerification": {
+    "date": "2026-12-01",
+    "zipHashMatchedGitHubAssetDigest": true,
+    "tool": "LLVM llvm-nm/llvm-objdump (Windows host, static inspection only)",
+    "definedLlmSymbols": [
+      "MNN::Transformer::Llm::createLLM",
+      "MNN::Transformer::Llm::destroy",
+      "MNN::Transformer::Llm::load",
+      "MNN::Transformer::Llm::set_config",
+      "MNN::Transformer::Llm::reset",
+      "MNN::Transformer::Llm::response(ChatMessages, ostream*, const char*, int)",
+      "MNN::Transformer::Llm::apply_chat_template(ChatMessages)",
+      "MNN::Transformer::Llm::tokenizer_encode(string)"
+    ],
+    "iosAppBuild": "not performed: macOS/Xcode unavailable",
+    "iosDeviceInference": "not performed",
+    "metalExecution": "not performed; selecting Metal is a backend request, not hardware-trace evidence"
+  }
+}

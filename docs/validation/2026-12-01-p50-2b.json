@@ -1,0 +1,38 @@
+{
+  "model": "qwen3.5-2b-mnn",
+  "backend": "cpu",
+  "tested_at": "2026-12-01T09:59:41.8528388+08:00",
+  "wifi_during": "0",
+  "mobile_data_during": "0",
+  "network_disabled_confirmed": true,
+  "text": {
+    "status": "ok",
+    "answer": "To solve $2 + 3$, you simply add the two numbers together:\n$$2 + 3 = 5$$",
+    "elapsed_ms": 2319,
+    "first_token_ms": 728,
+    "model": "qwen3.5-2b-mnn",
+    "backend": "cpu",
+    "available_ram": 2495991808
+  },
+  "text_semantic_pass": true,
+  "image": {
+    "status": "ok",
+    "answer": "Red",
+    "elapsed_ms": 8283,
+    "first_token_ms": 8209,
+    "model": "qwen3.5-2b-mnn",
+    "backend": "cpu",
+    "available_ram": 2548334592
+  },
+  "image_semantic_pass": true,
+  "video": {
+    "status": "ok",
+    "answer": "**红色 (Red)**",
+    "elapsed_ms": 16300,
+    "first_token_ms": 15994,
+    "model": "qwen3.5-2b-mnn",
+    "backend": "cpu",
+    "available_ram": 2645848064
+  },
+  "video_semantic_pass": true
+}

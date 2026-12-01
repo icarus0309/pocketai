@@ -1,0 +1,14 @@
+# Signing materials belong in ASCII StageRoot/private, never this source folder.
+private/
+*.p12
+*.pfx
+*.jks
+*.key
+*.pem
+*.dpapi
+*.cer
+*.p7b
+*.csr
+*.hap
+*.log
+*.local.json

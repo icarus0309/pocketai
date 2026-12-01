@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "scope": "Observed samples only; no universal device, quality, memory or acceleration claim",
+  "pi_version": "0.73.1",
+  "android": {
+    "device": "Huawei P50 Pro",
+    "soc": "Kirin 9000",
+    "ram_gib": 8,
+    "system": "HarmonyOS 4.2 Android compatibility environment",
+    "legacy_cpu_offline_samples": [
+      {
+        "model": "qwen3.5-0.8b-mnn",
+        "backend": "cpu",
+        "network_disabled_confirmed": true,
+        "text_elapsed_ms": 7031,
+        "image_elapsed_ms": 21681,
+        "video_elapsed_ms": 47401,
+        "text_arithmetic_sample_passed": true,
+        "image_quality_assessment": "insufficient: contradictory empty/white/red descriptions",
+        "video_scope": "red short clip sampled as images; not general video understanding"
+      },
+      {
+        "model": "qwen3.5-2b-mnn",
+        "backend": "cpu",
+        "network_disabled_confirmed": true,
+        "text_elapsed_ms": 2319,
+        "image_elapsed_ms": 8283,
+        "video_elapsed_ms": 16300,
+        "text_arithmetic_sample_passed": true,
+        "image_quality_assessment": "red image sample answered Red",
+        "video_scope": "red short clip sampled as images; not general video understanding"
+      }
+    ],
+    "public_evidence": [
+      "2026-12-01-p50-0.8b.json",
+      "2026-12-01-p50-2b.json"
+    ],
+    "automatic_media_semantic_flags": "Keyword match only; red/Chinese-red is insufficient to establish image quality",
+    "pi_filesystem_round_trip": "pending updated APK installation confirmation and device retest",
+    "prior_pi_attempt": "Failed parsing malformed nested tool-call JSON; no successful write/read round trip recorded; earlier list_files continuation does not establish this workflow",
+    "llm_npu_execution_verified": false
+  },
+  "windows": {
+    "hardware": {
+      "gpu": "Intel Iris Xe",
+      "cpu": "Intel Core i7-1270P",
+      "os": "Windows 11 x64",
+      "memory": "32GB"
+    },
+    "runtime": "official Node24.18.1 + llama.cpp b12774",
+    "model": "bartowski Qwen3.5-2B Q4_K_M",
+    "backend": "cpu",
+    "real_pi_read_write_round_trip": "passed in source and copied portable directories",
+    "model_calls_per_round_trip": 3,
+    "copied_package_short_reply_ms": 943,
+    "browser_ui": {
+      "evidence": "2026-12-01-windows-ui.json",
+      "write_read_disk_check_passed": true,
+      "tool_calls": [
+        "write_file",
+        "read_file"
+      ],
+      "network_disabled_tested": false,
+      "history_display_fix_recheck": "pending"
+    },
+    "private_source_record_names": [
+      "windows-acceptance.json",
+      "windows-e2e.json"
+    ],
+    "limitations": [
+      "Single sample wrote three lines when one line was requested",
+      "Vulkan not tested",
+      "Clean or independent offline PC not tested",
+      "VC installer verified but not executed",
+      "Image and video understanding not supported"
+    ]
+  },
+  "harmony": {
+    "version": "0.2.0",
+    "status": "local compilation and packaging passed; device validation pending",
+    "artifact_filename": "pocketai-harmony-pi-0.2.0-unsigned.hap",
+    "artifact_bytes": 6854183,
+    "artifact_sha256": "a62c04d2b82fdcd0362602d029e626240fa4e218de9800689aaa45afc0493e1e",
+    "shared_ui_sha256": "36ead03c22945a2832351b4533337b13419285b90bec68d710fc12406308692e",
+    "shared_ui_exact_match": true,
+    "history_display_fix_included": true,
+    "backend": "MNN 3.6.2 OHOS ARM64 CPU",
+    "signed": false,
+    "current_version_device_tests_performed": false,
+    "pi_filesystem_round_trip_verified": false,
+    "llm_npu_execution_verified": false,
+    "legacy_0_1_x_results": "Historical native CPU and tiny CANN samples do not validate the 0.2.0 Pi route"
+  },
+  "ios": {
+    "status": "source-prepared-not-ios-built",
+    "sdk_zip_sha256_verified": true,
+    "framework_sha256_verified": true,
+    "llm_defined_symbols_checked": 8,
+    "shell_syntax_checks": [
+      "prepare-sdk.sh",
+      "build.sh",
+      "package.sh"
+    ],
+    "pi_csp_fixture_tests_passed": 6,
+    "fixture_scope": "JavaScript fixture only; not WKWebView or native-model acceptance",
+    "xcodebuild_executed": false,
+    "apple_signing_performed": false,
+    "device_tests_performed": false,
+    "metal_execution_verified": false,
+    "ipa_produced": false
+  }
+}

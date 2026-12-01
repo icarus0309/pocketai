@@ -1,0 +1,38 @@
+{
+  "model": "qwen3.5-0.8b-mnn",
+  "backend": "cpu",
+  "tested_at": "2026-12-01T09:49:00.8043129+08:00",
+  "wifi_during": "0",
+  "mobile_data_during": "0",
+  "network_disabled_confirmed": true,
+  "text": {
+    "status": "ok",
+    "answer": "Since you haven't provided the context where \"2\" and \"3\" are coming from, I will calculate based on standard arithmetic rules. The result is simply $5$.",
+    "elapsed_ms": 7031,
+    "first_token_ms": 1236,
+    "model": "qwen3.5-0.8b-mnn",
+    "backend": "cpu",
+    "available_ram": 2745851904
+  },
+  "text_semantic_pass": true,
+  "image": {
+    "status": "ok",
+    "answer": "The image you've provided is an empty, empty space with no recognizable shape or symbol. It appears to be:\n\n- **Empty / Empty Space**\n- A white square that has been filled with red background color (the `rgb` style in CSS)\n\nIf you could provide additional context about what this might represent—like it being used as a background for something like text or another shape—I'd be happy to offer more. Otherwise, I can't help further!",
+    "elapsed_ms": 21681,
+    "first_token_ms": 12193,
+    "model": "qwen3.5-0.8b-mnn",
+    "backend": "cpu",
+    "available_ram": 3099435008
+  },
+  "image_semantic_pass": true,
+  "video": {
+    "status": "ok",
+    "answer": "这些两幅图片都是纯红色背景。红色是一种常见的高饱和度、高对比度的颜色，它在视觉上是极具辨识度的，“”红色\"\"这种色彩被广泛应用于图形界面（如菜单、按钮和图标）中以表示“激活”、“当前”或“重要”。",
+    "elapsed_ms": 47401,
+    "first_token_ms": 35451,
+    "model": "qwen3.5-0.8b-mnn",
+    "backend": "cpu",
+    "available_ram": 3198345216
+  },
+  "video_semantic_pass": true
+}

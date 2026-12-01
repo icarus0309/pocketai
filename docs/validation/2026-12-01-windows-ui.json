@@ -1,0 +1,21 @@
+{
+  "tested_at": "2026-12-01T10:20:22.7048868+08:00",
+  "platform": "windows-x64",
+  "method": "CUA browser UI, real local llama.cpp model and genuine Pi Agent",
+  "model": "Qwen3.5-2B-Q4_K_M",
+  "pi_version": "0.73.1",
+  "tool_calls": [
+    "write_file",
+    "read_file"
+  ],
+  "expected_file": "ui-proof.txt",
+  "expected_content": "LOCAL_PI_OK",
+  "actual_file_content": "LOCAL_PI_OK",
+  "file_content_matches": true,
+  "browser_final_response": "The file ui-proof.txt has been created and verified. The exact text inside the file is: LOCAL_PI_OK",
+  "ui_tools_results_visible": true,
+  "network_disabled_tested": false,
+  "history_reload_text_display_bug_found": true,
+  "history_fix_recheck": "pending",
+  "passed": true
+}

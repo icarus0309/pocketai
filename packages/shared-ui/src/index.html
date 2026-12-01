@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>口袋 AI</title>
+  <link rel="stylesheet" href="pocketai.css">
+</head>
+<body>
+  <div id="app">
+    <header><div><h1>口袋 AI</h1><p>本地模型 · Pi Agent</p></div><button id="refresh" title="检查本地连接">检查连接</button></header>
+    <section class="controls"><label>模型 <select id="model" aria-label="选择本地模型"></select></label><button id="new-chat">新对话</button><button id="open-chat">图片 / 视频</button></section>
+    <div id="status" role="status">正在连接本地推理…</div>
+    <main id="messages" aria-live="polite"></main>
+    <section id="welcome"><div class="eyebrow">内容留在本机</div><h2>从一句话开始。</h2><p>对话，或让助手整理工作区里的文本文件。<br>工具执行过程会显示在消息中。</p><button id="example">列出工作区文件</button></section>
+    <form id="composer"><textarea id="input" rows="2" placeholder="输入消息，或描述要完成的文件任务…" aria-label="消息"></textarea><div class="send-row"><span id="workspace">本地工作区</span><button id="send" type="submit">发送</button></div></form>
+    <footer>Pi 0.73.1 · 文件工具仅限本地工作区</footer>
+  </div>
+  <script src="pocketai.js"></script>
+</body>
+</html>

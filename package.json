@@ -1,0 +1,15 @@
+{
+  "name": "pocketai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/agent-core", "packages/shared-ui"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "npm run build --workspace @pocketai/shared-ui",
+    "pretest": "npm run build",
+    "test": "npm run test --workspace @pocketai/agent-core && npm run test --workspace @pocketai/shared-ui"
+  },
+  "devDependencies": { "esbuild": "0.25.12" },
+  "overrides": { "basic-ftp": "6.2.6" }
+}

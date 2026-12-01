@@ -1,0 +1,189 @@
+{
+  "project": "alibaba/MNN",
+  "tag": "3.6.2",
+  "source_commit": "7e3c6fb5225d3ccf22807ee641332669df34650d",
+  "release_url": "https://github.com/alibaba/MNN/releases/tag/3.6.2",
+  "license_source": "https://github.com/alibaba/MNN/blob/7e3c6fb5225d3ccf22807ee641332669df34650d/LICENSE.txt",
+  "notes": [
+    "ZIP SHA256 is locally calculated and compared with GitHub asset digest when available.",
+    "Headers are exact release-commit files; public MNN headers include transitive include dependencies.",
+    "OHOS ARM64 CPU build; no Huawei NPU claim."
+  ],
+  "files": [
+    {
+      "path": "mnn_3.6.2_harmony_arm64_cpu.zip",
+      "bytes": 2100550,
+      "sha256": "9e9fda36e7193d7842ca9731d2c93e5e00eed68244d567cef7acbc393ce731a0",
+      "url": "https://github.com/alibaba/MNN/releases/download/3.6.2/mnn_3.6.2_harmony_arm64_cpu.zip",
+      "github_asset_digest": "sha256:9e9fda36e7193d7842ca9731d2c93e5e00eed68244d567cef7acbc393ce731a0"
+    },
+    {
+      "path": "lib/arm64-v8a/libMNN.so",
+      "bytes": 5885488,
+      "sha256": "c03ec786bc57691f0d0178c9afb9c394ad9cae833b1fac3921429d6db2447b78",
+      "source_zip_entry": "mnn_3.6.2_harmony_arm64_cpu/arm64-v8a/libMNN.so"
+    },
+    {
+      "path": "include/MNN/AutoTime.hpp",
+      "bytes": 1303,
+      "sha256": "d5df4db8ac56a5a2634f6632401cef2a2d2aaadfd1b0b13a8c6f04f81335f004",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/AutoTime.hpp"
+    },
+    {
+      "path": "include/MNN/ErrorCode.hpp",
+      "bytes": 877,
+      "sha256": "de7d2290e4e2f024ae51707298c30721a283367eb90a7abac113d27248d56dd0",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/ErrorCode.hpp"
+    },
+    {
+      "path": "include/MNN/HalideRuntime.h",
+      "bytes": 11476,
+      "sha256": "f1d35170fa3fc1c7433ca1d18ca5d016ad230f26a0ecfba91b9a7ef9a49f7a37",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/HalideRuntime.h"
+    },
+    {
+      "path": "include/MNN/ImageProcess.hpp",
+      "bytes": 5648,
+      "sha256": "206f4ff03f84895ffc14d3b0cb498a8c91467b9198196bb42fc41fe707fbb4cb",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/ImageProcess.hpp"
+    },
+    {
+      "path": "include/MNN/Interpreter.hpp",
+      "bytes": 18644,
+      "sha256": "3a8f13170819eb702eec30200d53febe908337577756601336e3782cdac0d7ad",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/Interpreter.hpp"
+    },
+    {
+      "path": "include/MNN/MNNDefine.h",
+      "bytes": 2827,
+      "sha256": "c20693fb9a7d0e13c1868a9fc436154a5d0bc73e168255a3b95a3eb25ac1b97a",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/MNNDefine.h"
+    },
+    {
+      "path": "include/MNN/MNNForwardType.h",
+      "bytes": 5447,
+      "sha256": "7a3aa7951b4999d579c0185d9f2b50698595c80d5116ed23e735821493d57153",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/MNNForwardType.h"
+    },
+    {
+      "path": "include/MNN/MNNSharedContext.h",
+      "bytes": 1539,
+      "sha256": "8196661b135eaaa3e89903f40945f453675e2cd8d4e59707d54a95ea3f702de0",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/MNNSharedContext.h"
+    },
+    {
+      "path": "include/MNN/Matrix.h",
+      "bytes": 55948,
+      "sha256": "4becb851c912f987b895b08c0b10743f107430c8552a34da9bac3c447c692d1e",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/Matrix.h"
+    },
+    {
+      "path": "include/MNN/Rect.h",
+      "bytes": 18903,
+      "sha256": "cec3ec954565d2e03bb749ac9513b53dae8b2389208b490d9cfa588b2eca1ea4",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/Rect.h"
+    },
+    {
+      "path": "include/MNN/Tensor.hpp",
+      "bytes": 9381,
+      "sha256": "6f28b4d0338c6760582ed8d5632fa0c3691bdfacc421753b6d86407466a7bf5c",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/Tensor.hpp"
+    },
+    {
+      "path": "include/MNN/expr/Executor.hpp",
+      "bytes": 6666,
+      "sha256": "64a19252e009604e705ace5e6ce7ed8804727401812389a74039831ca7d6c226",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/Executor.hpp"
+    },
+    {
+      "path": "include/MNN/expr/ExecutorScope.hpp",
+      "bytes": 783,
+      "sha256": "a7132e5e98cf1a5db9e5e2f22fbf2d940d484a0e73b6d30b00913c13e113e2ab",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/ExecutorScope.hpp"
+    },
+    {
+      "path": "include/MNN/expr/Expr.hpp",
+      "bytes": 7717,
+      "sha256": "61731668921de87770fc703c4675995c8f92103677432c78768481fa346f072b",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/Expr.hpp"
+    },
+    {
+      "path": "include/MNN/expr/ExprCreator.hpp",
+      "bytes": 290,
+      "sha256": "853120410621ffad5fa47bc50732674d009e40aa3b5205bd4426baa1b0835f17",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/ExprCreator.hpp"
+    },
+    {
+      "path": "include/MNN/expr/MathOp.hpp",
+      "bytes": 7585,
+      "sha256": "893bce404a402d02986ee6e8d7212bc7ffc804d052c6adf0b1cd1e2032491879",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/MathOp.hpp"
+    },
+    {
+      "path": "include/MNN/expr/Module.hpp",
+      "bytes": 5114,
+      "sha256": "259f3a72d89333107acfaef97e4fc92f421afebecb7e0e868d22fc15f595c32d",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/Module.hpp"
+    },
+    {
+      "path": "include/MNN/expr/NeuralNetWorkOp.hpp",
+      "bytes": 11648,
+      "sha256": "8319e2a61ce0ce0dcca93298a34f89fde69438aa8804a2d21eed05fa02e55687",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/NeuralNetWorkOp.hpp"
+    },
+    {
+      "path": "include/MNN/expr/Optimizer.hpp",
+      "bytes": 1615,
+      "sha256": "88a674fe723ca80c3d5e38979178d47eb156310772ade0fcc291dd2e38a4f03b",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/Optimizer.hpp"
+    },
+    {
+      "path": "include/MNN/expr/Scope.hpp",
+      "bytes": 2692,
+      "sha256": "32556d33c702215c3185e373507b71a8087d29363326cb140cf273bedecdaa7c",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/expr/Scope.hpp"
+    },
+    {
+      "path": "include/MNN/plugin/PluginContext.hpp",
+      "bytes": 4146,
+      "sha256": "2b5185ec107e4b0166d521f79510e7939108fddbe5e0280357ba378c94e45b29",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/plugin/PluginContext.hpp"
+    },
+    {
+      "path": "include/MNN/plugin/PluginKernel.hpp",
+      "bytes": 2235,
+      "sha256": "5100976ad3228dad2314b833d9f6b58761f24947d3912de544101ef9fd1a2135",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/plugin/PluginKernel.hpp"
+    },
+    {
+      "path": "include/MNN/plugin/PluginShapeInference.hpp",
+      "bytes": 1555,
+      "sha256": "c6a5268384916da6be3015c33db20e1dbd5a2fa1ce4400a44e099879953f13c2",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/include/MNN/plugin/PluginShapeInference.hpp"
+    },
+    {
+      "path": "include/llm/llm.hpp",
+      "bytes": 12844,
+      "sha256": "ac4e6c65e62b88d9de569a0e6c437b4ebabf6510d4fa70c7249a97695483c462",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/transformers/llm/engine/include/llm/llm.hpp"
+    },
+    {
+      "path": "include/llm/attention_mask.hpp",
+      "bytes": 6027,
+      "sha256": "5d62d1fafe588801ee19e625060a9fb834b424700c06cd7349453bf060c1a2c1",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/transformers/llm/engine/include/llm/attention_mask.hpp"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 11346,
+      "sha256": "a830d59c4f98d110e0540d0581efada06192ba6e798434307d1794b07a290302",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/LICENSE.txt"
+    },
+    {
+      "path": "official-build-harmony.sh",
+      "bytes": 3409,
+      "sha256": "62f8bfdad1152c8d6c01e0ba56c34829175ec121ebbca3d9ea0a6af1ae136911",
+      "url": "https://raw.githubusercontent.com/alibaba/MNN/7e3c6fb5225d3ccf22807ee641332669df34650d/package_scripts/harmony/build.sh"
+    }
+  ]
+}

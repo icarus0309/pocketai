@@ -1,0 +1,8 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "pocket-ai-harmony-probe",
+  "version": "0.1.0",
+  "description": "口袋 AI 原生鸿蒙 NPU 工程验证",
+  "dependencies": {},
+  "devDependencies": {}
+}

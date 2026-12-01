@@ -1,0 +1,10 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "entry",
+  "version": "0.1.0",
+  "description": "原生鸿蒙 NNRt 与 CANN 验证界面",
+  "main": "",
+  "author": "Pocket AI Lab",
+  "license": "Apache-2.0",
+  "dependencies": { "libentry.so": "file:./src/main/cpp/types/libentry" }
+}

@@ -1,0 +1,12 @@
+.hvigor/
+oh_modules/
+node_modules/
+build/
+entry/build/
+entry/.cxx/
+local.properties
+*.p12
+*.p7b
+*.cer
+*.csr
+signing*.json5

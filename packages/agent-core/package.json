@@ -1,0 +1,14 @@
+{
+  "name": "@pocketai/agent-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js", "./bridge": "./src/bridge.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "0.73.1",
+    "@mariozechner/pi-ai": "0.73.1",
+    "typebox": "1.1.24"
+  }
+}

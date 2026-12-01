@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "modelId": "qwen3.5-0.8b-mnn",
+  "name": "Qwen3.5-0.8B-MNN",
+  "format": "mnn",
+  "modelType": "qwen3_5",
+  "parametersBillions": 0.8,
+  "vision": true,
+  "source": "hf",
+  "repository": "taobao-mnn/Qwen3.5-0.8B-MNN",
+  "revision": "3208b55b2e3c948016c9d380a697be881a1f12f8",
+  "mirrorRepository": "MNN/Qwen3.5-0.8B-MNN",
+  "mirrorRevision": "594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6",
+  "totalBytes": 542300560,
+  "license": {
+    "spdx": "Apache-2.0",
+    "upstreamModel": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+    "upstreamLicense": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+    "conversionModelCard": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/blob/3208b55b2e3c948016c9d380a697be881a1f12f8/README.md"
+  },
+  "compatibility": {
+    "androidApp": "MNN Chat 0.8.3",
+    "evidence": "Official APK model_market.json lists this model; 2B min_app_version=0.8.0.1. Intended compatibility is not a device inference test.",
+    "backend": "cpu",
+    "threadNum": 4,
+    "memory": "low",
+    "precision": "low",
+    "enableThinking": false,
+    "initialContextTokens": 1024,
+    "initialMaxNewTokens": 128,
+    "notes": [
+      "Pinned pre-November-refresh export, with tokenizer.txt. Do not mix with current main files.",
+      "OpenCL warning in official model market; CPU first.",
+      "Download bytes do not equal inference peak memory."
+    ]
+  },
+  "files": [
+    {
+      "name": "config.json",
+      "size": 652,
+      "sha256": "92853033efe602f95efca3e1c05cd8b108f973c8beed417843a9671f8147ed8d",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/config.json",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/config.json"
+      }
+    },
+    {
+      "name": "llm.mnn",
+      "size": 2148136,
+      "sha256": "94e0459e10584487a3bda77dc3c3322c0c01cfc9d223a7284e8d07345bf877d5",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/llm.mnn",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/llm.mnn"
+      }
+    },
+    {
+      "name": "llm.mnn.weight",
+      "size": 470382614,
+      "sha256": "4e25ef4cbfb49a33013d17300c2f68cd9c9ce8f2e3f7b947fd2c574ec297ca5e",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/llm.mnn.weight",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/llm.mnn.weight"
+      }
+    },
+    {
+      "name": "llm_config.json",
+      "size": 8691,
+      "sha256": "33f2c15bda1911ed666418437f45900e78185b57b883545e5d02c14f92a0907b",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/llm_config.json",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/llm_config.json"
+      }
+    },
+    {
+      "name": "tokenizer.txt",
+      "size": 6465727,
+      "sha256": "7e75de1f279a10b65bd9dc1a5207205cb8993823861c4c42bbbd74e48e1c23a4",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/tokenizer.txt",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/tokenizer.txt"
+      }
+    },
+    {
+      "name": "visual.mnn",
+      "size": 251528,
+      "sha256": "05e92b95a1295ee747b0436061b7ae7b1d1d3c7903306fe99e4af13e5aca3de3",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/visual.mnn",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/visual.mnn"
+      }
+    },
+    {
+      "name": "visual.mnn.weight",
+      "size": 63043212,
+      "sha256": "4c03fcac0d164d014e5cd1a1d7ab4fc95babbec724a268f3ba486c5db3511161",
+      "urls": {
+        "hf": "https://huggingface.co/taobao-mnn/Qwen3.5-0.8B-MNN/resolve/3208b55b2e3c948016c9d380a697be881a1f12f8/visual.mnn.weight",
+        "ms": "https://modelscope.cn/models/MNN/Qwen3.5-0.8B-MNN/resolve/594e8d3c5dcdd8ae7ff488a3ba5920c503721fe6/visual.mnn.weight"
+      }
+    }
+  ]
+}

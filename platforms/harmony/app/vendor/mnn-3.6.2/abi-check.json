@@ -1,0 +1,38 @@
+{
+  "target": "aarch64-linux-ohos",
+  "library": "runtime/libMNN.so",
+  "library_sha256": "c03ec786bc57691f0d0178c9afb9c394ad9cae833b1fac3921429d6db2447b78",
+  "sdk_runtime": "native/llvm/lib/aarch64-linux-ohos/libc++_shared.so",
+  "path_bases": {
+    "library": "Directory containing this ABI report",
+    "sdk_runtime": "Configured HarmonyOS SDK root; audited public native SDK runtime"
+  },
+  "sdk_runtime_sha256": "b0455e6756bc102afa17b6bbfc934d941bbfb7db4d7d5e74ef453fb770274230",
+  "mnn_undefined_std_n1_count": 138,
+  "missing_std_n1_symbols": [],
+  "notes": [
+    "Symbol availability is checked without loading or executing the ARM64 library.",
+    "The app must use OHOS libcxx-ohos headers (__n1) and the matching SDK libc++_shared.so.",
+    "System-private std::__h libraries do not establish the ABI of the app NDK runtime.",
+    "Final linking, packaging, device loading and real inference remain separate checks."
+  ],
+  "wrapper_mnn_public_references": [
+    "_ZN3MNN11Transformer3Llm10set_configERKNSt4__n112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+    "_ZN3MNN11Transformer3Llm7destroyEPS1_",
+    "_ZN3MNN11Transformer3Llm8responseERKNSt4__n16vectorINS2_4pairINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEESA_EENS8_ISB_EEEEPNS2_13basic_ostreamIcS7_EEPKci",
+    "_ZN3MNN11Transformer3Llm9createLLMERKNSt4__n112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+    "_ZNK3MNN11Transformer3Llm19apply_chat_templateERKNSt4__n16vectorINS2_4pairINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEESA_EENS8_ISB_EEEE"
+  ],
+  "wrapper_missing_mnn_public_symbols": [],
+  "all_cpp_runtime_reference_count": 150,
+  "cpp_runtime_symbols_not_in_libcxx": [
+    "__cxa_atexit",
+    "__cxa_finalize"
+  ],
+  "c_runtime_symbols_verified": [
+    "__cxa_atexit",
+    "__cxa_finalize"
+  ],
+  "sdk_c_runtime": "native/sysroot/usr/lib/aarch64-linux-ohos/libc.so",
+  "unresolved_cpp_runtime_after_sdk_libcxx_and_libc": []
+}

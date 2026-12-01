@@ -1,0 +1,6 @@
+{
+  "name": "libentry.so",
+  "version": "0.1.0",
+  "types": "./index.d.ts",
+  "description": "NNRt capability probe native bindings"
+}

@@ -1,0 +1,11 @@
+Pocket AI Android prototype
+
+This application uses unmodified native inference libraries and a public model
+catalog from Alibaba MNN / MNN Chat 0.8.3, licensed under Apache License 2.0.
+Project: https://github.com/alibaba/MNN
+Prebuilt artifact: https://meta.alicdn.com/data/mnn/apks/mnn_chat_0_8_3.apk
+See assets/licenses/MNN-APACHE-2.0.txt for the license.
+
+The app interface, downloader integration and runtime adapter are maintained in
+the accompanying source tree. Model weights are separate downloads and retain
+their respective licenses. No affiliation with Alibaba or Huawei is implied.

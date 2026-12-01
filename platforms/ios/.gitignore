@@ -1,0 +1,10 @@
+vendor/
+Resources/SharedUI/
+Resources/ModelRegistry/
+Resources/MNN-LICENSE.txt
+PocketAI.xcodeproj/
+DerivedData/
+export/
+*.xcarchive/
+*.mobileprovision
+*.xcuserstate

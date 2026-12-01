@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01",
+  "status": "source-prepared-not-ios-built",
+  "host": "Windows",
+  "sdkZipSha256Verified": true,
+  "frameworkSha256Verified": true,
+  "definedLlmSymbolStemsVerified": [
+    "3MNN11Transformer3Llm9createLLM",
+    "3MNN11Transformer3Llm7destroy",
+    "3MNN11Transformer3Llm4loadEv",
+    "3MNN11Transformer3Llm10set_config",
+    "3MNN11Transformer3Llm5resetEv",
+    "3MNN11Transformer3Llm16tokenizer_encodeERKNSt3__112basic_string",
+    "3MNN11Transformer3Llm19apply_chat_template",
+    "3MNN11Transformer3Llm8responseERKNSt3__16vectorINS2_4pairI"
+  ],
+  "licenseSha256Verified": "a830d59c4f98d110e0540d0581efada06192ba6e798434307d1794b07a290302",
+  "shellSyntaxChecks": [
+    "prepare-sdk.sh",
+    "build.sh",
+    "package.sh"
+  ],
+  "piCoreCspFallbackTest": {
+    "command": "node --disallow-code-generation-from-strings --test packages/agent-core/test/pi-loop.test.js",
+    "passed": 6,
+    "failed": 0,
+    "scope": "Existing shared Pi loop fixtures with dynamic Function disabled; not WKWebView or native-model acceptance"
+  },
+  "iosSdkCompilerAvailable": false,
+  "xcodebuildExecuted": false,
+  "appleSigningPerformed": false,
+  "iosDeviceTestsPerformed": false,
+  "metalExecutionVerified": false,
+  "ipaProduced": false
+}
