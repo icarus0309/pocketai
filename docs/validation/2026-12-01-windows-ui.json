@@ -16,6 +16,7 @@
   "ui_tools_results_visible": true,
   "network_disabled_tested": false,
   "history_reload_text_display_bug_found": true,
-  "history_fix_recheck": "pending",
-  "passed": true
+  "history_fix_recheck": "passed: CUA reload of updated portable app restored the complete user text and final assistant reply",
+  "passed": true,
+  "history_recheck_shared_ui_sha256": "36ead03c22945a2832351b4533337b13419285b90bec68d710fc12406308692e"
 }

@@ -39,7 +39,15 @@
     "automatic_media_semantic_flags": "Keyword match only; red/Chinese-red is insufficient to establish image quality",
     "pi_filesystem_round_trip": "pending updated APK installation confirmation and device retest",
     "prior_pi_attempt": "Failed parsing malformed nested tool-call JSON; no successful write/read round trip recorded; earlier list_files continuation does not establish this workflow",
-    "llm_npu_execution_verified": false
+    "llm_npu_execution_verified": false,
+    "current_pi_apk": {
+      "filename": "pocketai-android-0.2.0.apk",
+      "bytes": 9233835,
+      "sha256": "adf50a0dfa18ee1c6a99430bc00e75b58e05ed9fdb4896de5c4d194ae0740bcb",
+      "signature": "development, v2/v3 verified",
+      "shared_ui_sha256": "36ead03c22945a2832351b4533337b13419285b90bec68d710fc12406308692e",
+      "final_apk_device_validation": "pending device owner installation confirmation"
+    }
   },
   "windows": {
     "hardware": {
@@ -62,7 +70,7 @@
         "read_file"
       ],
       "network_disabled_tested": false,
-      "history_display_fix_recheck": "pending"
+      "history_display_fix_recheck": "passed: actual CUA reload restored text blocks"
     },
     "private_source_record_names": [
       "windows-acceptance.json",
@@ -74,7 +82,15 @@
       "Clean or independent offline PC not tested",
       "VC installer verified but not executed",
       "Image and video understanding not supported"
-    ]
+    ],
+    "portable_archive": {
+      "filename": "PocketAI-Windows-x64-0.1.0-cpu.zip",
+      "bytes": 1460619541,
+      "sha256": "37c8ad166b8c67a01ce62b803b8249df866fd04c8487a74a1a569a81c9fcbbb2",
+      "contains_model": true,
+      "contains_runtime": true,
+      "contains_user_data": false
+    }
   },
   "harmony": {
     "version": "0.2.0",
