@@ -22,10 +22,10 @@ function usage() {
 }
 
 export function createLocalAgent({ host, model = 'local-model', systemPrompt = '你是口袋 AI，一个在本机运行的助手。请使用用户的语言回答。',
-  toolNames = TOOL_SCHEMAS.map((tool) => tool.name), maxModelCalls = 6, maxTokens = 256 } = {}) {
+  toolSchemas = TOOL_SCHEMAS, toolNames = toolSchemas.map((tool) => tool.name), maxModelCalls = 6, maxTokens = 256 } = {}) {
   if (!host?.generate || !host?.executeTool) throw new Error('A local generate/executeTool host is required');
   let modelCalls = 0;
-  const schemas = TOOL_SCHEMAS.filter((tool) => toolNames.includes(tool.name));
+  const schemas = toolSchemas.filter((tool) => toolNames.includes(tool.name));
   const agentTools = schemas.map((schema) => ({ ...schema, label: schema.name, executionMode: 'sequential',
     execute: async (_id, args, signal) => {
       if (signal?.aborted) throw abortedError();

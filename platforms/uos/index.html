@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="session" content="__SESSION_KEY__"><title>口袋 AI · 表格工作台</title><link rel="stylesheet" href="/style.css"></head>
+<body><aside>
+<div class="brand"><svg viewBox="0 0 42 42" width="38" height="38" fill="none"><rect width="42" height="42" rx="13" fill="#115849"/><path d="M10 12h22v11a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9Z" stroke="#fff" stroke-width="2.4"/><path d="m11 17 10 6 10-6" stroke="#a9e3b2" stroke-width="2.6"/></svg><strong>口袋 AI</strong><small>离线版</small></div>
+<button id="new" class="solid">＋　新建任务</button>
+<div class="label">本次表格 <span id="count">0</span></div>
+<label id="drop" tabindex="0"><input id="add" type="file" accept=".xlsx,.xls,.csv" multiple hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4M7 8l5-5 5 5M12 3v13"/></svg><b>添加或拖入表格</b><small>XLSX · XLS · CSV</small></label>
+<div id="files"></div><div class="grow"></div>
+<div class="privacy"><strong>数据仅在本机处理</strong><p>原文件保持不变。结果保存在主目录的 PocketAI/结果 文件夹。</p></div>
+<button id="exit">退出应用</button></aside>
+<main><header><b>表格工作台</b><span id="status" title="正在启动">连接中</span></header>
+<section id="scroll"><div id="chat" class="frame"><div id="welcome">
+<svg viewBox="0 0 120 90" width="112" height="84" aria-hidden="true"><g transform="rotate(-10 52 44)"><rect x="17" y="12" width="69" height="65" rx="11" fill="#c6dfcc"/></g><rect x="33" y="12" width="69" height="66" rx="10" fill="#126150"/><rect x="42" y="28" width="51" height="40" rx="4" fill="#fff"/><path stroke="#b8d5c9" stroke-width="2" d="M42 41h51M42 54h51M59 28v40M76 28v40"/><path d="M99 2c1 10 4 14 14 16-10 1-13 5-14 15-2-10-6-14-15-15 9-2 13-6 15-16" fill="#e1ae55" stroke="white" stroke-width="2"/></svg>
+<h1>今天要处理哪些表格？</h1><p>添加文件后，直接描述你想要的结果。</p>
+<div id="ideas">
+<button data-example="请按上传顺序合并各表，按客户编号去重，保留第一条记录。"><span>⧉</span><strong>合并去重</strong><small>按客户编号保留首条</small></button>
+<button data-example="请筛选余额大于 50 万元的记录，按支行统计记录数和余额合计。"><span>∑</span><strong>筛选汇总</strong><small>按支行统计余额</small></button>
+<button data-example="请按客户编号对账，对比两张表的余额，列出单边记录和差额。"><span>⇄</span><strong>双表对账</strong><small>找出差额和单边记录</small></button>
+</div></div></div></section>
+<footer class="frame">
+<div id="error" role="alert"></div>
+<div class="composer"><div id="manual" hidden>
+<div class="grid"><label>操作<select id="action"><option value="process">合并 / 筛选 / 汇总</option><option value="compare">双表对账</option><option value="lookup">按左表关联</option></select></label><div id="fields"></div></div>
+<p id="hint"></p></div>
+<textarea id="prompt" rows="3" maxlength="1500" placeholder="输入要求，例如「按部门汇总报销金额」" aria-label="任务要求"></textarea>
+<div class="actions"><button id="mode" title="无需模型，直接设置处理规则">规则模式</button><small id="step"></small><button class="solid" id="send">发送　↑</button></div></div>
+<div id="note">Qwen3.5-9B · Pi Agent　｜　请复核执行规则和结果后再使用</div>
+</footer></main><script src="/ui.js"></script></body></html>

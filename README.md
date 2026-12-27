@@ -12,7 +12,7 @@
 | 原生 HarmonyOS | HAP；ArkWeb + Pi + MNN OHOS | 0.2 Pi 版本本地编译；今天未进行鸿蒙真机测试。此前 Mate 80 原生 CPU/NPU 小算例属于 0.1.x 验证 | [HarmonyOS 说明](platforms/harmony/README.md) |
 | iOS | WKWebView + Pi + MNN iOS framework | 源码、SDK 准备与 Xcode 构建流程；需要 macOS/Xcode/Apple 签名，尚无 IPA 或 iPhone 验收 | [iOS 说明](docs/ios.md) |
 | Windows x64 | 自带 Node + llama.cpp + Pi UI + GGUF + 启动脚本 | 当前 Windows 11 / i7-1270P 已完成真实模型与 Pi 文件工作流测试；详见平台说明 | [Windows 说明](platforms/windows/README.md) |
-| 信创 | 待定 | 挂起；待确定系统、CPU 指令集和驱动后适配 | 暂不构建 |
+| 信创 · 统信 UOS 20 | x86-64 AVX2、glibc 2.28，Pi + Qwen3.5-9B + Python 表格工具 | 隔离 Linux 环境完成真实模型和合成表格测试，兆芯真机待验 | [离线安装和构建](platforms/uos/README.md) |
 
 [本轮验收记录](docs/validation.md)区分构建通过、真实推理通过、工具闭环通过和回答质量。P50 Pi 的前两次通过使用早期 0.2.0 包（SHA256 `bd3ed096…b5cdbd`）；最终包 `adf50a0d…740bcb` 已安装、核对手机包 SHA，并完成第三次中文断网闭环。三个文件任务通过不代表模型在复杂任务上的可靠性，也不提供手机全局文件或应用控制权限。
 
@@ -25,6 +25,7 @@ platforms/android/         Java + MNN JNI；保留原生模型管理和媒体聊
 platforms/harmony/         ArkTS + NAPI + MNN OHOS；保留旧 CPU/CANN 验证页
 platforms/ios/             Swift + Objective-C++ + MNN iOS
 platforms/windows/         Node 本地服务、工作区工具、运行环境清单
+platforms/uos/             统信离线 Excel 工作台、分卷安装与自检
 model-registry/            固定版本、完整文件大小/SHA256、Hugging Face/ModelScope 双源
 scripts/                   各平台构建、下载、启动、打包和验收脚本
 ```
